@@ -1,0 +1,17 @@
+{
+  "title": "Nepal District Hazard Dataset: daily climate, disaster incidents and exposure for 77 districts, 1990 to 2026",
+  "upload_type": "dataset",
+  "version": "1.0.0",
+  "publication_date": "2026-12-01",
+  "creators": [
+    {"name": "Bello, Malik Pelumi", "orcid": "0009-0004-0906-2731"}
+  ],
+  "description": "<p>Daily climate, recorded disaster incidents and exposure indicators for all 77 districts of Nepal. The climate table has 1,031,107 rows (NASA POWER, 1 Jan 1990 to 30 Aug 2026) with a seasonal 1991-2020 rainfall normal, anomaly and extreme-rain flag. The incident table has 12,512 landslide, flood, heavy-rainfall and avalanche incidents from the Government of Nepal BIPAD Portal (2011 to 6 Sep 2026). District tables give 2021 census population, elevation, slope and river measures (HydroSHEDS), and OpenStreetMap roads, bridges, hospitals and schools. Every table joins on district_id.</p><p>Limitations are documented in the README: NASA POWER's 50 km grid means 77 districts share 45 rainfall series; BIPAD coverage is denser after 2011 and its loss fields are incomplete; the incident table does not carry the casualty totals of the 26 August 2026 Bhote Koshi flash flood.</p><p>Licences differ by file: see LICENSES.md. Code: MIT. Most tables: CC BY 4.0. district_infrastructure.csv: ODbL 1.0 (OpenStreetMap). Incident records originate from BIPAD, which states no licence; the source is credited.</p>",
+  "access_right": "open",
+  "license": "cc-by-4.0",
+  "keywords": ["Nepal", "disaster risk", "floods", "landslides", "climate", "NASA POWER", "BIPAD", "open data", "districts"],
+  "related_identifiers": [
+    {"identifier": "https://github.com/malikbello/nepal-district-hazard-dataset", "relation": "isSupplementedBy", "resource_type": "software"}
+  ],
+  "language": "eng"
+}

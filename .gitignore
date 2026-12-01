@@ -1,0 +1,7 @@
+# the data tables are published on Zenodo and Kaggle, not committed
+data/climate_hazard_daily.parquet
+data/climate_hazard_daily.csv.gz
+scratch/
+release/
+__pycache__/
+*.pyc

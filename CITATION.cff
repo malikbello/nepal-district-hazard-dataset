@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use this dataset, please cite it, and cite the underlying sources listed in LICENSES.md."
+title: "Nepal District Hazard Dataset: daily climate, disaster incidents and exposure for 77 districts, 1990 to 2026"
+version: 1.0.0
+date-released: 2026-12-01
+type: dataset
+authors:
+  - family-names: Bello
+    given-names: Malik Pelumi
+    orcid: "https://orcid.org/0009-0004-0906-2731"
+license: CC-BY-4.0
+keywords:
+  - Nepal
+  - disaster risk
+  - floods
+  - landslides
+  - climate
+  - open data
+repository-code: "https://github.com/malikbello/nepal-district-hazard-dataset"
