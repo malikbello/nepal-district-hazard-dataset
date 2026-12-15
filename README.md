@@ -89,6 +89,6 @@ uv run --with pandas --with pyarrow python build/make_dictionary.py .
 
 ## Cite
 
-Bello, M. P. (2026). *Nepal District Hazard Dataset: daily climate, disaster incidents and exposure for 77 districts, 1990 to 2026* (Version 1.0.0) [Data set]. Zenodo. DOI to be added at publication.
+Bello, M. P. (2026). *Nepal District Hazard Dataset: daily climate, disaster incidents and exposure for 77 districts, 1990 to 2026* (Version 1.0.0) [Data set]. Zenodo. https://doi.org/10.5281/zenodo.24729735
 
 Cite the underlying sources as well: NASA POWER, BIPAD (Government of Nepal), HydroSHEDS (Lehner, Verdin and Jarvis, 2008), OpenStreetMap contributors, and Nepal National Statistics Office.
